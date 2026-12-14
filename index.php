@@ -14,5 +14,6 @@ $data = date("d/m/Y");
 
     <p>Nome: <?php echo $nome; ?></p>
     <p>Data: <?php echo $data; ?></p>
+	<?php include 'rodape.php'; ?>
 </body>
 </html>
