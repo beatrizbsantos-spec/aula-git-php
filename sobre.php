@@ -11,6 +11,6 @@ $nome = "Beatriz Brito dos Santos";
 <body>
     <h1>Sobre mim</h1>
     <p>Meu nome é <?php echo $nome; ?>.</p>
-    <p>Este projeto foi desenvolvido por Beatriz.</p>
+    <p>Projeto desenvolvido durante o curso do SENAI.</p>
 </body>
 </html>
