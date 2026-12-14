@@ -56,3 +56,19 @@ http://localhost:8000
 
 \- GitHub
 
+
+
+\## Arquivos ignorados pelo Git
+
+
+
+O arquivo .env não deve ser enviado ao GitHub porque pode conter senhas, credenciais e informações privadas do banco de dados.
+
+
+
+A pasta vendor/ é ignorada porque contém dependências do projeto, que podem ser instaladas novamente quando necessário.
+
+
+
+O arquivo .gitignore impede que esses arquivos sejam enviados ao repositório.
+
